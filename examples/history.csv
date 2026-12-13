@@ -1,0 +1,8 @@
+Lot No,Depot,Movement,Qty,Note
+0012,North,Receipt,5,Synthetic row
+0012,North,Dispatch,0,Zero inventory movement retained
+0012,North,Dispatch,0,Zero inventory movement retained
+0012,South,Receipt,7,Same lot different depot
+12,North,Receipt,9,Leading-zero lot is distinct
+0027,North,Receipt,1,Second matched lot
+0033,,Receipt,2,Incomplete key
